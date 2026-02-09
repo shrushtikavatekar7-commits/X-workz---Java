@@ -1,15 +1,17 @@
 class Keyboard{
-    public static void main(String[] args) {
-	String productName = "Wireless Keyboard";
-            String brand = "Logitech";
-            int price = 2499;
-            String color = "Black";
-            String type = "Wireless";
-            String connectivity = "Bluetooth";
-            String battery = "AA";
-            String compatibility = "Windows/Mac";
-            double rating = 4.3;
-            String warranty = "1 Year";
+    
+	static String productName = "Wireless Keyboard";
+    static String brand = "Logitech";
+    static int price = 2499;
+    static String color = "Black";
+    static String type = "Wireless";
+    static String connectivity = "Bluetooth";
+    static String battery = "AA";
+    static String compatibility = "Windows/Mac";
+    static double rating = 4.3;
+    static String warranty = "1 Year";
+			
+public static void main(String[] args) {
 
             System.out.println(productName);
             System.out.println(brand);
@@ -22,3 +24,4 @@ class Keyboard{
             System.out.println(rating);
             System.out.println(warranty);
         }
+}

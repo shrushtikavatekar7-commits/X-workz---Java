@@ -1,16 +1,20 @@
 class MobilePhone {
-    public static void main(String[] args) {
+    
 
-            String productName = "iPhone 14";
-            String brand = "Apple";
-            int price = 69999;
-            String color = "Blue";
-            String storage = "128GB";
-            String camera = "12MP";
-            String battery = "3279mAh";
-            String os = "iOS";
-            double rating = 4.6;
-            String warranty = "1 Year";
+            static String productName = "iPhone 14";
+            static String brand = "Apple";
+            static int price = 69999;
+            static String color = "Blue";
+            static String storage = "128GB";
+            static String camera = "12MP";
+            static String battery = "3279mAh";
+            static String os = "iOS";
+            static double rating = 4.6;
+            static String warranty = "1 Year";
+			
+public static void main(String[] args) {
+				
+			
 
             System.out.println(productName);
             System.out.println(brand);

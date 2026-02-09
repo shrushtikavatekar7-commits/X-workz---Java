@@ -1,15 +1,17 @@
 class Earbuds{
-    public static void main(String[] args) {
+    
 	String productName = "AirPods Pro";
-            String brand = "Apple";
-            int price = 24999;
-            String color = "White";
-            String noiseCancellation = "Yes";
-            String batteryLife = "6 Hours";
-            String bluetooth = "Yes";
-            String chargingCase = "Yes";
-            double rating = 4.5;
-            String warranty = "1 Year";
+         static String brand = "Apple";
+         static int price = 24999;
+         static  String color = "White";
+         static   String noiseCancellation = "Yes";
+         static String batteryLife = "6 Hours";
+         static   String bluetooth = "Yes";
+         static   String chargingCase = "Yes";
+         static   double rating = 4.5;
+         static  String warranty = "1 Year";
+			
+public static void main(String[] args) {
 
             System.out.println(productName);
             System.out.println(brand);

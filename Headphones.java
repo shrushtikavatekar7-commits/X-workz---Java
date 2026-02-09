@@ -1,15 +1,18 @@
 class Headphones{
-    public static void main(String[] args) {
-	String productName = "Sony WH-1000XM4";
-            String brand = "Sony";
-            int price = 29999;
-            String color = "Black";
-            String type = "Over Ear";
-            String noiseCancellation = "Yes";
-            String batteryLife = "30 Hours";
-            String bluetooth = "Yes";
-            double rating = 4.7;
-            String warranty = "1 Year";
+    
+	
+	static String productName = "Sony WH-1000XM4";
+    static String brand = "Sony";
+    static int price = 29999;
+    static String color = "Black";
+    static String type = "Over Ear";
+    static String noiseCancellation = "Yes";
+    static String batteryLife = "30 Hours";
+    static String bluetooth = "Yes";
+    static double rating = 4.7;
+    static String warranty = "1 Year";
+			
+public static void main(String[] args) {
 
             System.out.println(productName);
             System.out.println(brand);

@@ -1,15 +1,17 @@
 class Airconditioner{
-    public static void main(String[] args) {
-	 String productName = "Split AC";
-            String brand = "LG";
-            int price = 38999;
-            String capacity = "1.5 Ton";
-            String type = "Inverter";
-            String color = "White";
-            String energyRating = "5 Star";
-            String cooling = "Fast";
-            double rating = 4.4;
-            String warranty = "1 Year";
+    
+	static String productName = "Split AC";
+    static String brand = "LG";
+    static int price = 38999;
+    static  String capacity = "1.5 Ton";
+    static  String type = "Inverter";
+    static  String color = "White";
+    static  String energyRating = "5 Star";
+    static  String cooling = "Fast";
+    static  double rating = 4.4;
+    static  String warranty = "1 Year";
+			
+public static void main(String[] args) {
 
             System.out.println(productName);
             System.out.println(brand);
@@ -22,3 +24,4 @@ class Airconditioner{
             System.out.println(rating);
             System.out.println(warranty);
         }
+}

@@ -1,15 +1,17 @@
 class CeilingFan{
-    public static void main(String[] args) {
-	String productName = "Ceiling Fan";
-            String brand = "Havells";
-            int price = 2999;
-            String color = "Brown";
-            String bladeSize = "1200mm";
-            String power = "75W";
-            String speed = "High";
-            String material = "Aluminium";
-            double rating = 4.3;
-            String warranty = "2 Years";
+    
+	static String productName = "Ceiling Fan";
+    static String brand = "Havells";
+    static int price = 2999;
+	static String color = "Brown";
+    static String bladeSize = "1200mm";
+    static String power = "75W";
+    static String speed = "High";
+    static String material = "Aluminium";
+    static double rating = 4.3;
+    static String warranty = "2 Years";
+			
+			public static void main(String[] args) {
 
             System.out.println(productName);
             System.out.println(brand);
@@ -22,3 +24,4 @@ class CeilingFan{
             System.out.println(rating);
             System.out.println(warranty);
         }
+}

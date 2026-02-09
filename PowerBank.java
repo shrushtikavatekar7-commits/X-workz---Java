@@ -1,15 +1,17 @@
 class PowerBank{
-    public static void main(String[] args) {
-	tring productName = "Power Bank";
-            String brand = "Mi";
-            int price = 1499;
-            String color = "Black";
-            String capacity = "20000mAh";
-            String fastCharging = "Yes";
-            String ports = "2 USB";
-            String weight = "430g";
-            double rating = 4.4;
-            String warranty = "6 Months";
+   
+	static String productName = "Power Bank";
+    static String brand = "Mi";
+    static int price = 1499;
+    static String color = "Black";
+    static String capacity = "20000mAh";
+    static String fastCharging = "Yes";
+    static String ports = "2 USB";
+    static  String weight = "430g";
+    static  double rating = 4.4;
+    static  String warranty = "6 Months";
+			
+			 public static void main(String[] args) {
 
             System.out.println(productName);
             System.out.println(brand);
@@ -22,3 +24,4 @@ class PowerBank{
             System.out.println(rating);
             System.out.println(warranty);
         }
+}

@@ -1,15 +1,17 @@
 class Mouse{
-    public static void main(String[] args) {
-	 String productName = "Wireless Mouse";
-            String brand = "HP";
-            int price = 999;
-            String color = "Black";
-            String dpi = "1600";
-            String connectivity = "Wireless";
-            String battery = "AA";
-            String compatibility = "Windows";
-            double rating = 4.1;
-            String warranty = "1 Year";
+    
+	 static String productName = "Wireless Mouse";
+     static String brand = "HP";
+     static int price = 999;
+     static String color = "Black";
+     static String dpi = "1600";
+     static String connectivity = "Wireless";
+     static String battery = "AA";
+     static String compatibility = "Windows";
+     static double rating = 4.1;
+     static String warranty = "1 Year";
+			
+			public static void main(String[] args) {
 
             System.out.println(productName);
             System.out.println(brand);
@@ -22,3 +24,4 @@ class Mouse{
             System.out.println(rating);
             System.out.println(warranty);
         }
+}

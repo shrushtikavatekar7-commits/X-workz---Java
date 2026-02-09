@@ -1,15 +1,17 @@
 class MixerGrinder{
     public static void main(String[] args) {
-	String productName = "Mixer Grinder";
-            String brand = "Prestige";
-            int price = 3499;
-            String color = "Black";
-            String power = "750W";
-            String jars = "3";
-            String speedControl = "Yes";
-            String motorType = "Copper";
-            double rating = 4.2;
-            String warranty = "1 Year";
+	static String productName = "Mixer Grinder";
+    static String brand = "Prestige";
+    static int price = 3499;
+    static String color = "Black";
+    static String power = "750W";
+    static String jars = "3";
+    static String speedControl = "Yes";
+    static String motorType = "Copper";
+    static double rating = 4.2;
+    static String warranty = "1 Year";
+			
+			public static void main(String[] args) {
 
             System.out.println(productName);
             System.out.println(brand);
@@ -22,3 +24,4 @@ class MixerGrinder{
             System.out.println(rating);
             System.out.println(warranty);
         }
+	}
